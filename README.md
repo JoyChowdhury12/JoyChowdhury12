@@ -1,28 +1,79 @@
-[![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)]
+<h1 align="center">Joy Roy Chowdhury</h1>
 
-<h1 align="center">Hi 👋, I'm Joy Chowdhury</h1>
-<h3 align="center">A passionate Mobile App developer from Bangladesh</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=joychowdhury12&label=Profile%20views&color=0e75b6&style=flat" alt="joychowdhury12" /> </p>
-
-- 🌱 I’m currently using **Flutter** for making real life projects
-
-- 💬 Ask me about **Android and ios**
-
-- 📫 How to reach me **jroy2181@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/joy-chowdhury-461453274" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="joy-chowdhury-461453274" height="30" width="40" /></a>
+<p align="center">
+  <b>AI Engineer &nbsp;·&nbsp; Full-Stack Developer &nbsp;·&nbsp; Researcher</b><br/>
+  Final-year Software Engineering student (Data Science) at Daffodil International University, Bangladesh
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/joyroychowdhury-researcher"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:jroy2181@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.joychowdhury.english_partner"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=joychowdhury12&show_icons=true&locale=en&layout=compact" alt="joychowdhury12" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=joychowdhury12&show_icons=true&locale=en" alt="joychowdhury12" /></p>
+### About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=joychowdhury12&" alt="joychowdhury12" /></p>
+I build AI products end to end, from fine-tuning models to shipping the web and mobile apps people actually use.
+
+- Fine-tuned **Qwen3-4B with QLoRA** for a fully local medical-report explainer (98.4% extraction accuracy)
+- Shipped an **AI-powered Android app** that is live on Google Play with real users
+- Co-author of **two manuscripts under review in Q1 journals** (Springer and Elsevier)
+- Currently focused on **LLM fine-tuning, OCR pipelines and full-stack AI apps**
+
+---
+
+### Featured projects
+
+#### 🩺 [MediLens: Bangla Blood-Test Report Explainer](https://github.com/JoyChowdhury12/medilens-ai) &nbsp; [▶ Demo video](https://youtu.be/rM6FKK29glg)
+Reads photos or PDFs of English blood-test reports and explains every value in plain Bangla, flagging abnormal results, urgency and which specialist to see.
+- Fully local AI pipeline with no external AI APIs: multi-pass OCR with voting, a rule-based expert system, and Qwen3-4B fine-tuned with 4-bit QLoRA
+- **98.4%** fully-correct report extraction (up from 89.0%) and **99.5%** value accuracy on a 100-report benchmark
+- Safety-check pass rate raised from **39% to 100%** on 600 held-out cases
+
+`Python` `PyTorch` `Hugging Face` `PEFT/QLoRA` `Ollama` `OpenCV` `FastAPI` `Next.js` `TypeScript` `NestJS` `PostgreSQL`
+
+#### 🗣️ [English Partner: AI Spoken-English & IELTS Practice](https://play.google.com/store/apps/details?id=com.joychowdhury.english_partner) &nbsp; · Live on Google Play
+An Android app where Bangladeshi learners practise spoken English and IELTS speaking with an AI partner that corrects their mistakes.
+- Serverless LLM gateway with automatic fallback across 4 providers (Gemini, Groq, OpenRouter, Cloudflare AI)
+- Speech recognition, native-speaker shadowing clips in 3 accents, Firebase sign-in and App Check (Play Integrity)
+
+`Flutter` `Dart` `Cloudflare Workers` `Firebase` `LLM APIs`
+
+#### 🏫 [Smart Campus Assistant System](https://github.com/JoyChowdhury12/Smart-Campus-Assistant-System) &nbsp; [🌐 Live app](https://smart-campus-assistant-ashy.vercel.app)
+A full-stack web app where students submit campus complaints and staff prioritise, assign and resolve them.
+- Rule-based priority engine (~200 keywords) across 7 categories, 4 priority levels and 6 departments
+- Updates sync across devices within about 5 seconds
+
+`React` `Vite` `Node.js` `Vercel Serverless` `Upstash Redis`
+
+---
+
+### Tech stack
+
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv" alt="AI and ML"/>
+&nbsp; Hugging Face Transformers · PEFT (LoRA, QLoRA) · Ollama · Tesseract · RapidOCR
+
+**Frontend & mobile**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,dart,flutter" alt="Frontend and mobile"/>
+
+**Backend & database**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,postgres,redis,firebase" alt="Backend and database"/>
+
+**Cloud & tools**<br/>
+<img src="https://skillicons.dev/icons?i=cloudflare,vercel,git,github" alt="Cloud and tools"/>
+
+---
+
+### GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JoyChowdhury12&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=JoyChowdhury12&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center">📫 Open to AI Engineer and Full-Stack Developer roles. Reach me at <a href="mailto:jroy2181@gmail.com">jroy2181@gmail.com</a></p>
