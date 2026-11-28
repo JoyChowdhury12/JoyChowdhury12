@@ -34,7 +34,7 @@ Reads photos or PDFs of English blood-test reports and explains every value in p
 
 `Python` `PyTorch` `Hugging Face` `PEFT/QLoRA` `Ollama` `OpenCV` `FastAPI` `Next.js` `TypeScript` `NestJS` `PostgreSQL`
 
-#### 🗣️ [English Partner: AI Spoken-English & IELTS Practice](https://play.google.com/store/apps/details?id=com.joychowdhury.english_partner) &nbsp; · Live on Google Play
+#### 🗣️ [English Partner: AI Spoken-English & IELTS Practice](https://play.google.com/store/apps/details?id=com.joychowdhury.english_partner) &nbsp; [📱 Live on Google Play](https://play.google.com/store/apps/details?id=com.joychowdhury.english_partner) &nbsp; [▶ Demo video](https://youtu.be/o0pfzLZWiro)
 An Android app where Bangladeshi learners practise spoken English and IELTS speaking with an AI partner that corrects their mistakes.
 - Serverless LLM gateway with automatic fallback across 4 providers (Gemini, Groq, OpenRouter, Cloudflare AI)
 - Speech recognition, native-speaker shadowing clips in 3 accents, Firebase sign-in and App Check (Play Integrity)
