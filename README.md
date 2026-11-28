@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/joyroychowdhury-researcher"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jroy2181@gmail.com"><img src="https://img.shields.io/badge/Email-jroy2181%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jroy2181@gmail.com"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jroy2181@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.joychowdhury.english_partner"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play"/></a>
 </p>
 
@@ -48,6 +48,14 @@ A full-stack web app where students submit campus complaints and staff prioritis
 
 `React` `Vite` `Node.js` `Vercel Serverless` `Upstash Redis`
 
+#### 📦 [StockFlow: Warehouse Inventory Management](https://github.com/JoyChowdhury12/stockflow) &nbsp; [🌐 Live app](https://stockflow-lovat.vercel.app)
+A full-stack, mobile-first web app for managing products and stock across multiple warehouses.
+- Stock in/out with live quantity updates, a full transaction history per product, and search by name or category
+- JWT authentication with bcrypt password hashing, profile management and email-based password reset
+- REST API built with Express and PostgreSQL; frontend deployed on Vercel, backend on Render
+
+`React` `React Router` `Node.js` `Express` `PostgreSQL` `JWT` `Vercel` `Render`
+
 ---
 
 ### Tech stack
@@ -76,4 +84,4 @@ A full-stack web app where students submit campus complaints and staff prioritis
 
 ---
 
-<p align="center">📫 Open to AI Engineer and Full-Stack Developer roles. Reach me at <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jroy2181@gmail.com">jroy2181@gmail.com</a></p>
+<p align="center">📫 Open to AI Engineer and Full-Stack Developer roles. <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jroy2181@gmail.com">Get in touch by email</a></p>
